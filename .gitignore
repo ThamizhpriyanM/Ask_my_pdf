@@ -1,0 +1,10 @@
+.env
+.venv
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+chroma_db/
+*.egg-info/
+
