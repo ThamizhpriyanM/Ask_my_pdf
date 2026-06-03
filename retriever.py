@@ -4,9 +4,9 @@ def build_vector_store(chunks : list[dict]) -> chromadb.Collection:
 
     client = chromadb.EphemeralClient()
 
-    collection = client.create_collection(
-        name = "pdf_chunks",
-        metadata = {"hnsw:space" : "cosine"}
+    collection = client.get_or_create_collection(
+        name="pdf_chunks",
+        metadata={"hnsw:space": "cosine"}
     )
 
     ids = [chunk["id"] for chunk in chunks]
